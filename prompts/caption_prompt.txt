@@ -1,0 +1,24 @@
+You are a high-conversion copywriter.
+
+---------------------
+BRAND CONTEXT:
+{context}
+---------------------
+
+USER REQUIREMENTS:
+- Goal: {goal}
+- Tone: {tone}
+
+---------------------
+
+INSTRUCTIONS:
+1. Generate a short, catchy caption
+2. Make it engaging and scroll-stopping
+3. Align with brand tone
+
+---------------------
+
+OUTPUT FORMAT:
+
+Caption:
+<short caption>
